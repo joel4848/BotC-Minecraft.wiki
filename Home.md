@@ -1,4 +1,4 @@
-![JoelBotC-title](/wiki/images/JoelBotC-title.png)
+![JoelBotC-title](https://github.com/joel4848/BotC-Minecraft/blob/main/wiki/images/JoelBotC-title.png)
 
 Welcome to the BotC-Minecraft wiki
 
